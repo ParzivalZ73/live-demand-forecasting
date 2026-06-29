@@ -1,0 +1,35 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments and bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Django and local runtime state
+db.sqlite3
+db.sqlite3-*
+*.sqlite
+*.sqlite3
+logs/
+staticfiles/
+media/
+
+# Generated demand and prediction logs
+data/demand_log.csv
+data/states/*/demand_log.csv
+data/states/*/prediction_log.csv
+
+# API response cache
+.cache/
+.cache.sqlite
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db

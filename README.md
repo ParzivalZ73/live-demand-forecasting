@@ -1,4 +1,7 @@
-# NTPC-NVVN-MP Power Demand Predictor
+# Live Electricity Demand Forecasting
+
+> Developed during my machine learning internship at NTPC Limited (June–July 2026).
+
 Django application for real-time and short-horizon power demand prediction across Indian states using MERIT demand data, Open-Meteo weather data, and per-state LightGBM models.
 
 ## What this project does
@@ -34,7 +37,7 @@ Django application for real-time and short-horizon power demand prediction acros
 
 ## Repository structure
 ```text
-NTPC-NVVN-MP/
+live-demand-forecasting/
 ├── manage.py
 ├── prediction.py
 ├── requirements.txt

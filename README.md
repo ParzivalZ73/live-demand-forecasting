@@ -244,15 +244,4 @@ This repo does not include a `Makefile`. Use `python manage.py ...` commands dir
 For a deeper operations runbook (admin workflows, full onboarding steps, troubleshooting), see:
 - `docs/OPERATIONS_GUIDE.md`
 
-## Preparing a GitHub push
 
-The repository ignores local secrets, virtual environments, SQLite databases, logs, API cache files, notebook checkpoints, and generated demand/prediction logs. Trained models and source datasets remain in the project because they support inference and research workflows.
-
-After creating an empty repository on GitHub, connect it and push the `main` branch:
-
-```bash
-git remote add origin https://github.com/<your-account>/<your-repository>.git
-git push -u origin main
-```
-
-Review `git status` and `git diff --cached` before committing. The project does not include a license; add one only if you intend to grant others reuse rights.
